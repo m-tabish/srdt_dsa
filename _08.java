@@ -1,7 +1,7 @@
 /**
  * Name: Mohd Tabish Khan Roll: ID: 202310101150006 Course: B.Tech CSE (DS+AI) - Group 61, 62
  */
-public class _8 {
+public class _08 {
     public static void main(String[] args) {
         int[][] mat = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
         int n = mat.length;
