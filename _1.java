@@ -1,26 +1,23 @@
-// Check if a Number is Prime:
-// Problem: Write a function to check if a given number is prime.
-// Input: Number: 29
-// Output: True
-// Explanation: 29 is a prime number.
-
-class _1 {
+/**
+ * Name: Mohd Tabish Khan Roll: ID: 202310101150006 Course: B.Tech CSE (DS+AI) - Group 61, 62
+ */
+public class _1 {
+    public static boolean isPrime(int n) {
+        if (n <= 1)
+            return false;
+        for (int i = 2; i * i <= n; i++) {
+            if (n % i == 0)
+                return false;
+        }
+        return true;
+    }
 
     public static void main(String[] args) {
         int n = 29;
-
-        if (n == 1 || n == 2)
-            System.out.printf("True", n);
-
-        int count = 0;
-        for (int i = 3; i < n / 2; i++) {
-            if (n % i == 0) {
-                count++;
-                break;
-            }
-
+        if (isPrime(n)) {
+            System.out.println("True");
+        } else {
+            System.out.println("False");
         }
-        System.out.println(count == 0 ? "True" : "False");
-
     }
 }
